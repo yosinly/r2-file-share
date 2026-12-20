@@ -1,0 +1,16 @@
+# Secrets and local environment
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example
+
+# Wrangler / dependencies / build output
+.wrangler/
+node_modules/
+dist/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
